@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="shortcut icon" href="./img/logo.jpg" type="image/x-icon">
+    <meta name="description" content="Tienda online de trabajo.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/productos.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/carrito.css">
+</head>
+<body>
+    <header>
+        <ul class="opcionesUsuario">
+                <li><a href="./login.html">Login</a></li>
+                <li><a href="./register.html">Registrarse</a></li>
+                <li><a href="productos.html"class="item-carrito"><i class="bi bi-cart-fill"></i>Carrito</a></li>
+                <li><a href="contactanos.html">Contactos</a></li>
+        </ul>
+
+    </header>
+    <header>
+      <div class="header-content">
+             <a href="index.html">
+          
+             <img src="../img/logo.jpg" alt="logo" class="logo">
+             </a>
+               <!--boton del menu repositor-->
+             <button>
+             <i class="fas fa-bars"></i>
+
+             </button>
+         <nav>
+                
+               
+                  <form action="a" method="get" class="barraDeBusqueda">
+                  <input type="text" name="buscar" placeholder="Buscar..." value="">
+                  <button type="submit"><i class="fas fa-search"></i></button>
+               </form>
+
+               <nav class="navegacion-principal">
+                     <ul>
+                         <button id="boton-close" class="menu-close BotonesResponsive">
+                         <i class="fas fa-times"></i>
+                         </button>
+                         <li class="opcionesUsuarioResponsive"><a href="session.html">ingresar</a></li>
+                         <li class="opcionesUsuarioResponsive"><a href="regster.html">Registrarse</a></li>
+                         <li><a href="productos.html">productos</a></li>
+                         <li class="item-carrito">
+                         <a href="productos.html" class="link-carrito" >
+                         <i class="bi bi-cart-fill"></i> Carrito</a>
+                         </li>
+                         <li><a href="sucursales.html">sucursales</a></li>
+                         <li><a href="contactanos.html">contactanos</a></li>    
+                    </ul>
+ 
+                </nav>
+          </nav>
+        </div>
+    </header>
+   
+    <!-- contenido principal-->
+     
+    <main>
+        <div class="ventaDeProductos">
+            <img src="../img/logo.jpg" alt="banner de venta" class="banner">
+        </div>
+        <h2 class="tituloProductos">Producto seleccionado</h2>
+        <section class="section-products">
+          
+          <article class="producto-item">
+                 <img src="../img/azul con bordes con flores (1).jpg" alt="producto 1">
+                 <div class="info"> 
+                    <h3>azul conbordes con flores</h3> 
+                    <p>comodo y fresco, consultar colores y estilos</p>
+                    <span class="precio" data-precio="35000"></span>
+                 </div>
+                 <div class="botonera-mobile">
+                     <button class="btn-agregar-carrito">
+                       <i class="bi bi-cart-plus"></i> Agregar al carrito
+                     </button>
+
+                     <button class="btn-comprar">
+                       <i class="bi bi-bag-check"></i> Comprar Ahora
+                     </button>
+                 </div>
+          </article>
+          <article class="producto-item">
+                 <img src="../img/bordo con linias gris.jpg" alt="producto 2">
+                 <div class="info"> 
+                    <h3>bordo con linias gris</h3> 
+                    <p>comodo y fresco, consultar colores y estilos. consultar talle i estilos</p>
+                    <span class="precio" data-precio="35000"></span>
+                 </div>
+                 <div class="botonera-mobile">
+                     <button class="btn-agregar-carrito">
+                       <i class="bi bi-cart-plus"></i> Agregar al carrito
+                     </button>
+
+                     <button class="btn-comprar">
+                       <i class="bi bi-bag-check"></i> Comprar Ahora
+                     </button>
+                 </div>
+          </article>
+          <article class="producto-item">
+                 <img src="../img/celeste con linias azul (1).jpg" alt="producto 3">
+                 <div class="info"> 
+                    <h3>celeste con linias azul</h3> 
+                    <p>comodo y fresco, consultar colores y estilos</p>
+                    <span class="precio" data-precio="35000"></span>
+                 </div>
+                 <div class="botonera-mobile">
+                     <button class="btn-agregar-carrito">
+                       <i class="bi bi-cart-plus"></i> Agregar al carrito
+                     </button>
+
+                     <button class="btn-comprar">
+                       <i class="bi bi-bag-check"></i> Comprar Ahora
+                     </button>
+                 </div>
+          </article>
+          <article class="producto-item">
+                 <img src="../img/negro con bordes celeste (1).jpg" alt="producto 4">
+                 <div class="info"> 
+                    <h3>negro con bordes celeste</h3> 
+                    <p>comodo y fresco, consultar colores y estilos</p>
+                    <span class="precio" data-precio="35000"></span>
+                 </div>
+                 <div class="botonera-mobile">
+                     <button class="btn-agregar-carrito">
+                       <i class="bi bi-cart-plus"></i> Agregar al carrito
+                     </button>
+
+                     <button class="btn-comprar">
+                       <i class="bi bi-bag-check"></i> Comprar Ahora
+                     </button>
+                 </div>
+          </article>
+        
+          <div id="modal-compra" class="modal">
+          <div class="modal-content">
+          <span class="cerrar">&times;</span>
+          <h3>Confirmar compra</h3>
+
+         <p id="nombreProducto"></p>
+         <p id="precioProducto"></p>
+ 
+         <label for="cantidad">Cantidad</label>
+         <input type="number" id="cantidad" min="1" value="1">
+
+         <label for="nombreComprador">Nombre del comprador</label>
+         <input type="text" id="nombreComprador" placeholder="Juan Pérez" required>
+
+         <label for="medioPago">Medio de pago</label>
+         <select id="medioPago" required>
+            <option value="">Seleccionar…</option>
+            <option value="mercadopago">Efectivo</option>
+            <option value="tarjeta">Tarjeta de crédito/débito</option>
+            <option value="transferencia">Transferencia bancaria</option>
+            <option value="mercadopago">Mercado Pago</option>
+         </select>
+
+         <label for="entrega">Entrega</label>
+         <select id="entrega" required>
+           <option value="local" selected>Retiro en el local</option>
+           <option value="envio">Envío a domicilio</option>
+         </select>
+
+           <!-- Dirección (oculta hasta elegir envío) -->
+      <div id="campoDireccion" style="display:none;">
+        <label for="direccion">Dirección de envío</label>
+        <input type="text" id="direccion" placeholder="Calle, número, ciudad">
+      </div>
+
+      <label for="comentarios">Comentarios / Observaciones</label>
+      <textarea id="comentarios" rows="3" placeholder="Ej: horario de entrega, referencias…"></textarea>
+
+      <div class="total-container">
+        <span>Total:</span>
+        <span id="totalCompra"></span>
+      </div>
+
+      <button class="btn-confirmar"> Confirmar Compra! </button>
+      </div>
+      </div>
+      <script></script>
+
+
+
+            
+        </section>
+        <footer>
+          <img src="../img/logo.jpg" alt="logo" class="logo">
+          <p>&copy; 2025 Todos los derechos reservados</p>
+          <a href="https://www.instagram.com/cyj_ambos/" target="_blank">instagram</a>
+          <nav>
+              <ul class="user-nav">
+                <li><a href="#">Home</a></li>
+                <li><a href="session.html">Login</a></li>
+                <li><a href="regster.html">Register</a></li>
+                <li><a href="productos.html" class="link-carrito">Carrito</a></li>
+              </ul>
+          </nav>
+        </footer>   
+        <section class="section-comments">
+            <div class="comment">
+                <h4>Usuario 1</h4>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                <h5>Fecha: 20/09/2025</h5>
+            </div>
+             <div class="comment">
+                <h4>Usuario 2</h4>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                <h5>Fecha: 02/10/2025</h5>
+            </div>
+             <div class="comment">
+                <h4>Usuario 3</h4>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                <h5>Fecha: 08/10/2025</h5>
+            </div>
+              <div class="comment">
+                <h4>Usuario 4</h4>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                <h5>Fecha: 30/10/2025</h5>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>

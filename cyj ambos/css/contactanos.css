@@ -1,0 +1,139 @@
+/* =============== FORMULARIO CONTACTO =============== */
+.ventanaDeProductos {
+  max-height: 600px;
+}
+.main-contacto {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.formulario-contacto {
+  max-width: 1200px;
+  width: 100%;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 25px;
+}
+
+.formulario-contacto h2 {
+  margin-bottom: 10px;
+  color: #2e2933;
+  text-align: center;
+  font-size: 28px;
+}
+
+.formulario-contacto p {
+  margin-bottom: 25px;
+  color: #333;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Campos del formulario */
+.grupo-input {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.grupo-input label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #3e1749;
+}
+
+.grupo-input input,
+.grupo-input textarea {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.95rem;
+  width: 100%;
+  background: #efdff7;
+}
+
+/* Enfasis al enfocar dentro del input */
+.grupo-input input:focus,
+.grupo-input textarea:focus {
+  border-color: #37263b;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0, 135, 245, 0.5);
+}
+
+/* Botón enviar */
+.btn-enviar {
+  display: block;
+  margin: 10px auto 0 auto;
+  background: #b846d4;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background .2s, transform .2s;
+}
+
+.btn-enviar:hover {
+  background: #332838;
+  transform: scale(1.05);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+  .formulario-contacto {
+    padding: 15px;
+  }
+
+  .formulario-contacto h2 {
+    font-size: 24px;
+  }
+
+  .formulario-contacto p {
+    font-size: 14px;
+  }
+}
+
+footer{
+ min-height: 200px;
+}
+
+
+/* ========== FIX FOOTER PEGADO ABAJO (solo para Contactanos) ========== */
+
+/* Fuerza al documento a ocupar el alto total */
+html, body {
+    height: 100%;
+}
+
+/* El body se convierte en un contenedor flex vertical */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* El footer queda siempre debajo */
+footer {
+    margin-top: auto;    /* 🔥 Garantiza que se pegue abajo */
+    width: 100%;
+}
+/* ✔ Contenedor del main ajustado al contenido SOLO PARA SUCURSALES */
+.contenedor {
+    background-color: rgb(57, 11, 68);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 1200px;
+    min-height: auto;
+    /* 🔥 Ajuste de altura correcto */
+    display: block;          /* deja que crezca según contenido */
+    height: auto;            /* se adapta al contenido */
+}

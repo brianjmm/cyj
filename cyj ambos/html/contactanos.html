@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cyj</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/carrito.css">
+    <link rel="stylesheet" href="../css/contactanos.css">
+</head>
+<body>
+     <header>
+          <div class="header-content">
+             <a href="../html/index.html">
+          
+             <img src="../img/logo.jpg" alt="logo" class="logo">
+             </a>
+               <!--boton del menu repositor-->
+             <button>
+             <i class="fas fa-bars"></i>
+
+             </button>
+               <nav>
+                    <ul class="opcionesUsuario">
+                     <li><a href="session.html">Login</a></li>
+                     <li><a href="regster.html">Registrarse</a></li>
+                     <li><a href="productos.html"class="item-carrito"><i class="bi bi-cart-fill"></i>Carrito</a></li>
+                     <li><a href="contactanos.html">Contactos</a></li>
+
+                    </ul>
+                  <form action="a" method="get" class="barraDeBusqueda">
+                     <input type="text" name="buscar" placeholder="Buscar..." value="">
+                     <button type="submit"><i class="fas fa-search"></i></button>
+                  </form>
+
+                 <nav class="navegacion-principal">
+                     <ul>
+                         <button id="boton-close" class="menu-close BotonesResponsive">
+                         <i class="fas fa-times"></i>
+                         </button>
+                         <li class="opcionesUsuarioResponsive"><a href="session.html">ingresar</a></li>
+                         <li class="opcionesUsuarioResponsive"><a href="regster.html">Registrarse</a></li>
+                         <li><a href="productos.html">productos</a></li>
+                         <li class="item-carrito">
+                         <a href="productos.html" class="link-carrito" >
+                         <i class="bi bi-cart-fill"></i> Carrito</a>
+                         </li>
+                         <li><a href="sucursales.html">sucursales</a></li>
+                         <li><a href="contactanos.html">contactanos</a></li>    
+                      </ul>
+ 
+                    </nav>
+              </nav>
+          </div>
+      </header>
+
+      <main class="contenedor">
+
+  <div class="ventanaDeProductos formulario-contacto">
+    <h2>Contactanos</h2>
+    <p>Dejanos tus datos y tu consulta. ¡Nos pondremos en contacto a la brevedad!</p>
+
+ <form id="form-contacto"
+      action="https://formspree.io/f/movgagal"
+        method="POST">
+
+  <div class="grupo-input">
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" name="nombre" placeholder="Juan" required>
+  </div>
+
+  <div class="grupo-input">
+    <label for="apellido">Apellido</label>
+    <input type="text" id="apellido" name="apellido" placeholder="Pérez" required>
+  </div>
+
+  <div class="grupo-input">
+    <label for="email">Correo electrónico</label>
+    <input type="email" id="email" name="email" placeholder="ejemplo@mail.com" required>
+  </div>
+
+  <div class="grupo-input">
+    <label for="consulta">Consulta / Observación</label>
+    <textarea id="consulta" name="message" rows="5" placeholder="Escribí tu mensaje aquí..." required></textarea>
+  </div>
+
+  <button type="submit" class="btn-enviar">Enviar</button>
+
+</form>
+  </div>
+
+</main>
+ <footer>
+        <img src="../img/logo.jpg" alt="logo" class="logo">
+        <p>&copy; 2025 Todos los derechos reservados</p>
+    </footer>
+    <script src="../js/index.js"></script>
+    <script src="../js/agregarProductos.js"></script>
+    <script src="../js/carrito.js"></script>
+</body>
+</html>
